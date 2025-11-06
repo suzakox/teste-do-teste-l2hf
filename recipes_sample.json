@@ -1,0 +1,184 @@
+[
+  {
+    "id": 1001,
+    "name": "Greater Healing Potion",
+    "successRate": 100,
+    "result": {
+      "itemId": 101,
+      "qty": 1
+    },
+    "ingredients": [
+      {
+        "itemId": 201,
+        "qty": 3
+      },
+      {
+        "itemId": 202,
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "id": 1002,
+    "name": "Soulshot (D) Compressed Package",
+    "successRate": 100,
+    "result": {
+      "itemId": 102,
+      "qty": 1
+    },
+    "ingredients": [
+      {
+        "itemId": 203,
+        "qty": 100
+      }
+    ]
+  },
+  {
+    "id": 2001,
+    "name": "Tallum Blade",
+    "successRate": 60,
+    "result": {
+      "itemId": 301,
+      "qty": 1
+    },
+    "ingredients": [
+      {
+        "itemId": 401,
+        "qty": 10
+      },
+      {
+        "itemId": 57,
+        "qty": 100000
+      }
+    ]
+  },
+  {
+    "id": 2002,
+    "name": "Oriharukon Dagger",
+    "successRate": 60,
+    "result": {
+      "itemId": 302,
+      "qty": 1
+    },
+    "ingredients": [
+      {
+        "itemId": 402,
+        "qty": 8
+      },
+      {
+        "itemId": 57,
+        "qty": 50000
+      }
+    ]
+  },
+  {
+    "id": 3001,
+    "name": "Blessed Spiritshot (Large)",
+    "successRate": 100,
+    "result": {
+      "itemId": 2010,
+      "qty": 1
+    },
+    "ingredients": [
+      {
+        "itemId": 210,
+        "qty": 50
+      }
+    ]
+  },
+  {
+    "id": 3002,
+    "name": "Crystal: Enria",
+    "successRate": 100,
+    "result": {
+      "itemId": 220,
+      "qty": 1
+    },
+    "ingredients": [
+      {
+        "itemId": 901,
+        "qty": 2
+      },
+      {
+        "itemId": 57,
+        "qty": 10000
+      }
+    ]
+  },
+  {
+    "id": 3003,
+    "name": "Elixir of Life",
+    "successRate": 80,
+    "result": {
+      "itemId": 230,
+      "qty": 1
+    },
+    "ingredients": [
+      {
+        "itemId": 202,
+        "qty": 5
+      },
+      {
+        "itemId": 901,
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "id": 4001,
+    "name": "Armor Plate (Grade A)",
+    "successRate": 50,
+    "result": {
+      "itemId": 4010,
+      "qty": 1
+    },
+    "ingredients": [
+      {
+        "itemId": 501,
+        "qty": 6
+      },
+      {
+        "itemId": 57,
+        "qty": 200000
+      }
+    ]
+  },
+  {
+    "id": 4002,
+    "name": "Shield Reinforcement",
+    "successRate": 75,
+    "result": {
+      "itemId": 4020,
+      "qty": 1
+    },
+    "ingredients": [
+      {
+        "itemId": 502,
+        "qty": 4
+      },
+      {
+        "itemId": 501,
+        "qty": 2
+      }
+    ]
+  },
+  {
+    "id": 5001,
+    "name": "Alchemy Stone",
+    "successRate": 30,
+    "result": {
+      "itemId": 5030,
+      "qty": 1
+    },
+    "ingredients": [
+      {
+        "itemId": 901,
+        "qty": 10
+      },
+      {
+        "itemId": 57,
+        "qty": 500000
+      }
+    ]
+  }
+]
